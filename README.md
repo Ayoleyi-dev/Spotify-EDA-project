@@ -1,5 +1,3 @@
-# Sportify-EDA-project---Code-Alpha
-Analysis of a sportify data set to give insights and analysis 
 # 🎵 Spotify Market Analysis & EDA
 
 ## 📌 Project Overview
@@ -39,5 +37,3 @@ Seaborn & Matplotlib: Data visualization
 
 Jupyter Notebook: Interactive analysis environment 
 
-This was supposed to be an internship final project but i got scammed 
-But the Resource and time cannot come to waste :) 
